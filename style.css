@@ -1,0 +1,108 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b0f1a;
+}
+
+/* DIV 01  */
+#div01 img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+/* CONTENEDOR */
+#contenedor {
+    width: 80%;
+    margin: auto;
+    background-color: white;
+}
+
+/* DIV 02 */
+#div02 {
+    background-color: #111;
+}
+
+#div02 ul {
+    list-style: none;
+    margin: 0;
+    padding: 12px;
+    text-align: center;
+}
+
+#div02 li {
+    display: inline;
+    margin: 0 20px;
+}
+
+#div02 a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* DIV 03 */
+#div03 {
+    display: flex;
+    padding: 20px;
+}
+
+.texto {
+    width: 50%;
+}
+
+.imagen {
+    width: 50%;
+}
+
+.imagen img {
+    width: 100%;
+}
+
+/* DIV 04 */
+#div04 {
+    padding: 20px;
+    text-align: center;
+}
+
+/* DIV 04 */
+#div04 {
+    margin-bottom: 15px;
+}
+
+/* DIV 05 */
+#div05 {
+    padding: 20px;
+}
+
+#div05 table {
+    width: 100%;
+    border-spacing: 15px;
+}
+
+/*  IZQUIERDA */
+.videos-columna {
+    width: 50%;
+}
+
+.videos-columna video {
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+/*  DERECHA */
+.texto-columna {
+    width: 50%;
+    vertical-align: top;
+    padding: 10px;
+}
+/* DIV 06 */
+#div06 {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}

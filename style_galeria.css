@@ -1,0 +1,103 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b0f1a;
+    color: white; 
+}
+
+/* DIV 01 */
+#div01 img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+/* CONTENEDOR */
+#contenedor {
+    width: 80%;
+    margin: auto;
+    background-color: black; 
+    color: white;
+}
+
+/* MENÚ */
+#div02 {
+    background-color: #111;
+}
+
+#div02 ul {
+    list-style: none;
+    margin: 0;
+    padding: 12px;
+    text-align: center;
+}
+
+#div02 li {
+    display: inline;
+    margin: 0 20px;
+}
+
+#div02 a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* DIV 03 GALERÍA */
+#div03 {
+    padding: 10px;
+}
+
+#div03 table {
+    width: 100%;
+    border-spacing: 1px;
+    table-layout: fixed;
+}
+
+#div03 td {
+    width: 33%;
+    height: 300px;
+    padding: 40px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+#div03 img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+/* DIV 04 */
+#div04 {
+    padding: 20px;
+    text-align: center;
+}
+
+/* DIV 05 */
+#div05 {
+    padding: 20px;
+}
+
+#div05 table {
+    width: 100%;
+    border-spacing: 10px;
+}
+
+#div05 img {
+    width: 100%;
+    height: 400px;  
+    object-fit: cover;
+    aspect-ratio: 9/16; 
+}
+
+/* DIV 06 */
+#div06 {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
